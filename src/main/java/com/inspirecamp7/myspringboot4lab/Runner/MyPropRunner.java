@@ -1,4 +1,4 @@
-package com.inspirecamp7.myspringboot4lab.runner;
+package com.inspirecamp7.myspringboot4lab.Runner;
 
 import com.inspirecamp7.myspringboot4lab.properties.MyPropProperties;
 import com.inspirecamp7.myspringboot4lab.vo.MyEnvironment;
@@ -15,18 +15,15 @@ import org.springframework.stereotype.Component;
 @Slf4j
 public class MyPropRunner implements ApplicationRunner {
 
-    // 1-4. @Value를 이용한 환경변수 주입
     @Value("${myprop.username}")
     private String username;
 
     @Value("${myprop.port}")
     private int port;
 
-    // 1-5. MyPropProperties Bean 주입
     @Autowired
     private MyPropProperties properties;
 
-    // MyEnvironment Bean 주입
     @Autowired
     private MyEnvironment environment;
 
